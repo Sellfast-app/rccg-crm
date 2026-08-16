@@ -35,3 +35,28 @@ input {
   scrollbar-width: thin;
   scrollbar-color: #dfe5df transparent;
 }
+
+.leaflet-container {
+  background: #f2f2f2;
+  font-family: inherit;
+}
+
+.leaflet-control-zoom {
+  overflow: hidden;
+  border: 0 !important;
+  border-radius: 6px !important;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1) !important;
+}
+
+.leaflet-control-zoom a {
+  width: 36px !important;
+  height: 36px !important;
+  border: 0 !important;
+  color: #071706 !important;
+  line-height: 36px !important;
+}
+
+.leaflet-control-zoom a:first-child {
+  background: #052004 !important;
+  color: #ffffff !important;
+}
